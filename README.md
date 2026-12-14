@@ -3,7 +3,7 @@
 [![Documentation](https://img.shields.io/badge/docs-docs.rs-blue?style=for-the-badge)](https://docs.rs/tauri-plugin-serialplugin/latest/tauri_plugin_serialplugin/all.html)
 [![GitHub issues](https://img.shields.io/github/issues/s00d/tauri-plugin-serialplugin?style=for-the-badge)](https://github.com/s00d/tauri-plugin-serialplugin/issues)
 [![GitHub stars](https://img.shields.io/github/stars/s00d/tauri-plugin-serialplugin?style=for-the-badge)](https://github.com/s00d/tauri-plugin-serialplugin/stargazers)
-[![Donate](https://img.shields.io/badge/Donate-Donationalerts-ff4081?style=for-the-badge)](https://www.donationalerts.com/r/s00d88)
+[![Donate](https://img.shields.io/badge/Donate-DALink-ff4081?style=for-the-badge)](https://dalink.to/s00d88)
 
 # Tauri Plugin — SerialPort
 
@@ -141,7 +141,7 @@ virtual serial pair. See [CONTRIBUTING.md](./CONTRIBUTING.md) and
 
 Report vulnerabilities privately as described in [SECURITY.md](./SECURITY.md).
 If the plugin helps you, you can support it via
-[DonationAlerts](https://www.donationalerts.com/r/s00d88).
+[DonationAlerts](https://dalink.to/s00d88).
 
 Dual-licensed under MIT or Apache-2.0 ([LICENSE-MIT](./LICENSE-MIT),
 [LICENSE-APACHE](./LICENSE-APACHE)).
