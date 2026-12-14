@@ -141,7 +141,7 @@ virtual serial pair. See [CONTRIBUTING.md](./CONTRIBUTING.md) and
 
 Report vulnerabilities privately as described in [SECURITY.md](./SECURITY.md).
 If the plugin helps you, you can support it via
-[DonationAlerts](https://dalink.to/s00d88).
+[DALink](https://dalink.to/s00d88).
 
 Dual-licensed under MIT or Apache-2.0 ([LICENSE-MIT](./LICENSE-MIT),
 [LICENSE-APACHE](./LICENSE-APACHE)).
